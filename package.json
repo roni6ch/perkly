@@ -1,0 +1,28 @@
+{
+  "name": "perkly",
+  "version": "1.0.0",
+  "description": "",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc",
+    "logos": "node scripts/fetch-brand-logos.mjs",
+    "test": "esbuild test/logic.test.ts --bundle --platform=node --format=esm --outfile=.tmp/logic.test.mjs --log-level=warning && node --test .tmp/logic.test.mjs test/logos.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3"
+  },
+  "private": true
+}
